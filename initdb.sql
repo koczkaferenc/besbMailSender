@@ -17,4 +17,4 @@ CREATE TABLE postanaplo (
   Primary Key(id)
 );
 
-INSERT INTO posta ( filename, cimek ) VALUES ('teszt.pdf', 'info@linux-szerver.hu');
+INSERT INTO posta ( filename, cimek ) VALUES ('teszt.pdf', 'info@linux-szerver.h; nagy.agi.1965@gmail.com');

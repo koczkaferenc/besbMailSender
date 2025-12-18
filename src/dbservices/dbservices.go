@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"database/sql"
 	"besbmailserver/types"
+	"besbmailserver/log"
 	_ "github.com/go-sql-driver/mysql"
 )
 
@@ -26,7 +27,7 @@ func GetJobs() ([]types.Posta, error) {
 	if conn == nil {
 		return nil, sql.ErrConnDone
 	}
-
+	log.Logmessage(fmt.Sprintf("SQL: Getjobs() indul."), 3)
 	rows, err := conn.Query(`
 		SELECT id, filename, cimek, statusz, probak
 		FROM posta
@@ -40,7 +41,7 @@ func GetJobs() ([]types.Posta, error) {
 	for rows.Next() {
 		var p types.Posta
 		if err := rows.Scan(&p.ID, &p.Filename, &p.Cimek, &p.Statusz, &p.Probak); err != nil {
-			fmt.Println("Scan hiba:", err)
+			log.Logmessage(fmt.Sprintf("Scan hiba a Getjobs() függvényben: %v", err), 1)
 			continue
 		}
 		jobs = append(jobs, p)
@@ -49,6 +50,6 @@ func GetJobs() ([]types.Posta, error) {
 	if err := rows.Err(); err != nil {
 		return nil, err
 	}
-
+	log.Logmessage(fmt.Sprintf("OK: Getjobs(): %d rekord.", len(jobs)), 3)
 	return jobs, nil
 }

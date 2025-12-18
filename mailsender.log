@@ -1,0 +1,129 @@
+[2025-12-18 09:58:00][1]: &{Log:{Logfile:./mailsender.log Loglevel:3} Files:{Rootdir:/Users/koczka.ferenc/dev/besbMailSender/datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 09:58:35][1]: Szerver indul.
+[2025-12-18 09:58:35][1]: &{Log:{Logfile:./mailsender.log Loglevel:3} Files:{Rootdir:/Users/koczka.ferenc/dev/besbMailSender/datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 09:58:45][1]: Szerver indul.
+[2025-12-18 09:58:45][3]: &{Log:{Logfile:./mailsender.log Loglevel:3} Files:{Rootdir:/Users/koczka.ferenc/dev/besbMailSender/datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 09:58:55][1]: Szerver indul.
+[2025-12-18 09:58:55][3]: &{Log:{Logfile:./mailsender.log Loglevel:3} Files:{Rootdir:/Users/koczka.ferenc/dev/besbMailSender/datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 09:59:09][1]: Szerver indul.
+[2025-12-18 10:00:57][1]: Szerver indul.
+[2025-12-18 10:00:57][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:02:28][1]: Szerver indul.
+[2025-12-18 10:02:28][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:03:23][1]: Szerver indul.
+[2025-12-18 10:03:23][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:03:23][1]: Scan hiba a Getjobs() függvényben: sql: expected 5 destination arguments in Scan, not 6
+[2025-12-18 10:06:14][1]: Szerver indul.
+[2025-12-18 10:06:14][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:07:26][1]: Szerver indul.
+[2025-12-18 10:07:26][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:07:26][1]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:07:52][1]: Szerver indul.
+[2025-12-18 10:07:52][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+
+[2025-12-18 10:07:52][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:08:40][1]: Szerver indul.
+[2025-12-18 10:08:40][3]: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+[2025-12-18 10:08:40][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:08:56][1]: Szerver indul.
+[2025-12-18 10:08:56][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+[2025-12-18 10:08:56][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:09:56][1]: Szerver indul.
+[2025-12-18 10:09:56][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213}}
+[2025-12-18 10:09:56][3]: SQL: Getjobs() indul.
+[2025-12-18 10:09:56][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:23:38][1]: Szerver indul.
+[2025-12-18 10:23:38][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:23:38][3]: SQL: Getjobs() indul.
+[2025-12-18 10:23:38][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:23:38][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.hu címre  szerveren.
+[2025-12-18 10:25:00][1]: Szerver indul.
+[2025-12-18 10:25:00][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:25:00][3]: SQL: Getjobs() indul.
+[2025-12-18 10:25:00][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:25:00][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.hu címre  szerveren.
+[2025-12-18 10:25:43][1]: Szerver indul.
+[2025-12-18 10:25:43][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:25:43][3]: SQL: Getjobs() indul.
+[2025-12-18 10:25:43][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:25:43][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.hu címre  szerveren.
+[2025-12-18 10:26:07][1]: Szerver indul.
+[2025-12-18 10:26:07][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:26:07][1]: init &{{../mailsender.log 3} {../datafiles} {localhost 3306 tesztdb tesztdb tesztdb} {212.92.23.213 5}}.
+[2025-12-18 10:26:07][3]: SQL: Getjobs() indul.
+[2025-12-18 10:26:07][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:26:07][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.hu címre 212.92.23.213 szerveren.
+[2025-12-18 10:31:45][1]: Szerver indul.
+[2025-12-18 10:31:45][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:31:45][3]: SQL: Getjobs() indul.
+[2025-12-18 10:31:45][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:31:45][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.hu címre 212.92.23.213 szerveren.
+[2025-12-18 10:33:07][1]: Szerver indul.
+[2025-12-18 10:33:07][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:33:07][3]: SQL: Getjobs() indul.
+[2025-12-18 10:33:07][1]: A Getjobs() függvény hibát adott vissza: invalid connection
+[2025-12-18 10:33:14][1]: Szerver indul.
+[2025-12-18 10:33:14][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:33:14][3]: SQL: Getjobs() indul.
+[2025-12-18 10:33:14][1]: A Getjobs() függvény hibát adott vissza: invalid connection
+[2025-12-18 10:33:18][1]: Szerver indul.
+[2025-12-18 10:33:18][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:33:18][3]: SQL: Getjobs() indul.
+[2025-12-18 10:33:18][1]: A Getjobs() függvény hibát adott vissza: invalid connection
+[2025-12-18 10:33:26][1]: Szerver indul.
+[2025-12-18 10:33:27][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:33:27][3]: SQL: Getjobs() indul.
+[2025-12-18 10:33:27][1]: A Getjobs() függvény hibát adott vissza: invalid connection
+[2025-12-18 10:33:32][1]: Szerver indul.
+[2025-12-18 10:33:32][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:33:32][3]: SQL: Getjobs() indul.
+[2025-12-18 10:33:33][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:33:33][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:33:33][1]: A Processmail() küldi a teszt.pdf fájlt  nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:34:58][1]: Szerver indul.
+[2025-12-18 10:34:58][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:34:58][3]: SQL: Getjobs() indul.
+[2025-12-18 10:34:58][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:34:58][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:34:58][1]: A Processmail() küldi a teszt.pdf fájlt nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:42:48][1]: Szerver indul.
+[2025-12-18 10:42:48][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:48:24][1]: Szerver indul.
+[2025-12-18 10:48:24][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:48:24][3]: SQL: Getjobs() indul.
+[2025-12-18 10:48:24][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:48:24][1]: A küldendő fájl nem található: ../datafiles/teszt.pdf
+[2025-12-18 10:48:32][1]: Szerver indul.
+[2025-12-18 10:48:32][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:48:32][3]: SQL: Getjobs() indul.
+[2025-12-18 10:48:32][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:48:32][1]: A küldendő fájl nem található: ../datafiles/teszt.pdf
+[2025-12-18 10:48:50][1]: Szerver indul.
+[2025-12-18 10:48:50][3]: Konfigurációs beállítások: &{Log:{Logfile:../mailsender.log Loglevel:3} Files:{Rootdir:../datafiles} Db:{Server:localhost Port:3306 Db:tesztdb User:tesztdb Pass:tesztdb} Mail:{Server:212.92.23.213 Maxtries:5}}
+[2025-12-18 10:48:50][3]: SQL: Getjobs() indul.
+[2025-12-18 10:48:50][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:48:50][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:48:50][1]: A Processmail() küldi a teszt.pdf fájlt nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:52:15][3]: SQL: Getjobs() indul.
+[2025-12-18 10:52:15][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:52:15][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:52:15][1]: A Processmail() küldi a teszt.pdf fájlt nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:54:19][3]: SQL: Getjobs() indul.
+[2025-12-18 10:54:19][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:54:19][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:54:19][1]: A Processmail() küldi a teszt.pdf fájlt nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:54:19][1]: Levél sikeresen kézbesítve: {ID:1 Filename:teszt.pdf Cimek:info@linux-szerver.h; nagy.agi.1965@gmail.com Statusz:1 Probak:0}
+[2025-12-18 10:56:11][3]: SQL: Getjobs() indul.
+[2025-12-18 10:56:11][3]: OK: Getjobs(): 1 rekord.
+[2025-12-18 10:56:11][1]: A Processmail() küldi a teszt.pdf fájlt info@linux-szerver.h címre 212.92.23.213 szerveren.
+[2025-12-18 10:56:11][1]: A Processmail() küldi a teszt.pdf fájlt nagy.agi.1965@gmail.com címre 212.92.23.213 szerveren.
+[2025-12-18 10:56:11][1]: Levél sikeresen kézbesítve: {ID:1 Filename:teszt.pdf Cimek:info@linux-szerver.h; nagy.agi.1965@gmail.com Statusz:1 Probak:0}
