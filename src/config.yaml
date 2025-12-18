@@ -1,0 +1,10 @@
+files:
+  rootdir: /Users/koczka.ferenc/dev/besbMailSender/datafiles
+db:
+  server: localhost
+  port: 3306
+  user: tesztdb
+  pass: tesztdb
+  db: tesztdb
+mail:
+  server: 212.92.23.213
